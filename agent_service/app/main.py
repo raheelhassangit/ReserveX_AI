@@ -99,6 +99,7 @@ async def agent(
     config = {
         "configurable": {"thread_id": f"{user_key}:{session_id}"},
         "recursion_limit": 12,
+        **trace_config(user_key, session_id),
     }
     current_token.set(token)  # visible to the tools in this request only
 
