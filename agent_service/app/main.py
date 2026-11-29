@@ -19,6 +19,7 @@ from .agent import FALLBACK, build_graph
 from .config import settings
 from .django_client import get_me
 from .tools import current_token
+from .tracing import trace_config
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("agent")
