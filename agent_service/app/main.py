@@ -19,6 +19,7 @@ from .agent import FALLBACK, build_graph
 from .config import settings
 from .django_client import get_me
 from .tools import current_token
+from .tracing import trace_config
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("agent")
@@ -98,6 +99,7 @@ async def agent(
     config = {
         "configurable": {"thread_id": f"{user_key}:{session_id}"},
         "recursion_limit": 12,
+        **trace_config(user_key, session_id),
     }
     current_token.set(token)  # visible to the tools in this request only
 

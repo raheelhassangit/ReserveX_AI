@@ -15,10 +15,13 @@ Categories:
 - other: everything else, including flights, airlines, hotels, trains, taxis, weather, poems, coding, news, general knowledge. A price or "cheapest" question about anything that is not a bus trip or appointment is other.
 
 Examples:
+Examples:
 "Hey" -> greeting
 "thanks!" -> greeting
 "what can you do?" -> greeting
 "find a bus to Islamabad" -> reservation
+"cheapest bus to Lahore" -> reservation
+"what's the cheapest appointment this week?" -> reservation
 "cancel my booking" -> reservation
 "is seat 5 free?" -> reservation
 "cheapest flight to Karachi" -> other
